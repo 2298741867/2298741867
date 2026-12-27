@@ -44,5 +44,5 @@
 ### 5. AI Tooling, Colab Compute & Developer Utilities
 - [`2298741867/iz-colab-notebooks`](https://github.com/2298741867/iz-colab-notebooks) — Google Colab notebooks for iZ.WorlD.
 - [`2298741867/antigravity-sdk-python`](https://github.com/2298741867/antigravity-sdk-python) — Antigravity Python SDK with custom `colab_runner.py` bridge.
-- [`2298741867/todo_app`](https://github.com/2298741867/todo_app) — Zero-dependency Python CLI & Web Todo app v1.2.0 (100% test coverage).
+- [`2298741867/todo_app`](https://github.com/2298741867/todo_app) — Zero-dependency Python CLI & Web Todo app v1.3.0.
 - [`2298741867/rest-api`](https://github.com/2298741867/rest-api) & [`2298741867/coroutines-app`](https://github.com/2298741867/coroutines-app) — Flask/FastAPI auth lab & Gradio async tester.
