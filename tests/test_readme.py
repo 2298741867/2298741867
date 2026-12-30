@@ -17,6 +17,8 @@ GITHUB_REPO_RE = re.compile(
 TABLE_ROW_RE = re.compile(r"^\|(.+)\|$")
 
 EXPECTED_SUBDOMAINS = {
+    "https://izzi.casa": "https://github.com/2298741867/izzianity27-site",
+    "https://www.izzi.casa": "https://github.com/2298741867/izzianity27-site",
     "https://izzianity27.org": "https://github.com/2298741867/izzianity27-site",
     "https://covenant.izzianity27.org": "https://github.com/2298741867/izzianity27-site",
     "https://world.izzianity27.org": "https://github.com/2298741867/iz-world-webapp",
