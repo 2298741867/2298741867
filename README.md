@@ -10,6 +10,8 @@
 
 | Domain | App / Purpose | Canonical Repository |
 | --- | --- | --- |
+| [**izzi.casa**](https://izzi.casa) | Flagship Ecosystem Home — One House, Fifteen Doors, Every Door Free | [`izzianity27-site`](https://github.com/2298741867/izzianity27-site) |
+| [**www.izzi.casa**](https://www.izzi.casa) | Flagship Ecosystem Home (www) — One House, Fifteen Doors, Every Door Free | [`izzianity27-site`](https://github.com/2298741867/izzianity27-site) |
 | [**izzianity27.org**](https://izzianity27.org) | Main Non-Profit Home (7 Pacific Rim Communities) | [`izzianity27-site`](https://github.com/2298741867/izzianity27-site) |
 | [**covenant.izzianity27.org**](https://covenant.izzianity27.org) | Earthworm Starter Guides (5 Languages) & First Mirroring Covenant | [`izzianity27-site`](https://github.com/2298741867/izzianity27-site) |
 | [**world.izzianity27.org**](https://world.izzianity27.org) | iZ.WorlD Calendar, Solar Drift Lab & Monitor Agents | [`iz-world-webapp`](https://github.com/2298741867/iz-world-webapp) |
